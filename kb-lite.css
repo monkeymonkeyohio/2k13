@@ -1,0 +1,10 @@
+/* Fit-and-click extras for the keyboard picture in Settings */
+#kbd-map #keyboard { position: relative; border: 0; margin: 0; padding: 0; transform-origin: 0 0; width: max-content; }
+#kbd-map #keyboard-bg { padding: 0; border: 0; border-radius: 0; min-width: 0; min-height: 0; }
+#controls #kbd-map { display: block; padding: 0; background: #eee; border-radius: 8px; overflow: auto; position: relative; margin: 12px 0 4px; }
+#kbd-map .kic { width: 17px; height: 17px; object-fit: contain; vertical-align: middle; }
+#kbd-map .keycap { cursor: pointer; } #kbd-map .keycap:hover .keytop { filter: brightness(1.08); }
+#kbd-map .keycap.sel .keyborder { border-color: #1976d2 !important; }
+#kbd-map .keycap.sel .keytop { outline: 2px solid #1976d2; outline-offset: -1px; }
+#kbd-map .kb-sizer { position: relative; }
+#kbd-map i.kb { font-size: 16px; line-height: 1; }
